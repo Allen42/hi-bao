@@ -1,0 +1,17 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data|1-10": [
+        {
+            "u_id": 2,
+            "im_user_id": "user-13800008888",
+            "phone": "13800008888",
+            "name": "@cname",
+            "gender": null,
+            "nickname": "@cname",
+            "avatar": null,
+            "address": null,
+            "birthday": "1999-07-24"
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "status": 200,
+        "appId": "wx2cc7f5ec93e3e106",
+        "timeStamp": "1725615291",
+        "nonceStr": "qtsjulwgk1k",
+        "package": "prepay_id=wx0617345191440221c077e38d2f0d7e0000",
+        "signType": "RSA",
+        "paySign": "Df3skuE8650xNysNKHqq9JBJMYeRfPNf/5AtsOjyyJceDCI5GXk+fVscgf6QtBY6cps4w9C5zIOz6ArfrWsaVPS5kq83OX+HpF9M1I+LnLRJIXaXkL0GdXbcWH2hS5t4t06jFhUWAjnNKfKvRsP3U2BNvk5ROi9j5SGHwG1K3gFAkU881hYj+kd21FoDFjwvtCNzkoE5L6k4QNnZZSf/+sWtQk7CGWsFRfguBbUu7ekcYEcVudYt3l+l7+QJvGuFROxt/bNlMd2bBSILxQ/JjHbu+JxI0N8XT/8W3j0LJ1FAf0ia4gAyUHP1IqbF2JEYGWiPRqpF5iz3db/5qmVsKw=="
+    }
+}

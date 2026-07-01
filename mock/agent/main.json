@@ -1,0 +1,106 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "a_id": 3,
+        "im_user_id": "agent-13800008888",
+        "phone": "13800008888",
+        "name": "彭文涛",
+        "user_type": 3,
+        "company": "柚子街科技有限公司",
+        "entry_time": "2024-10-10T16:00:00.000Z",
+        "service_score": "4.5",
+        "remark_num": 1,
+        "service_uv": null,
+        "work_year": 3,
+        "bus_card_url": "",
+        "excuting_order_num": 2,
+        "bus_license_url": "",
+        "bus_license_code": "",
+        "tags": [
+            "热情",
+            "射手座",
+            "ENTP"
+        ],
+        "avatar": null,
+        "province": "北京市",
+        "city": "北京市",
+        "area": "东城区",
+        "get_uv": 0,
+        "latitude": "39.909088",
+        "longitude": "116.397643",
+        "altitude": 10,
+        "doc": [
+            {
+                "id": 18,
+                "a_id": "3",
+                "type": 3,
+                "file_url": "https://q3.itc.cn/q_70/images03/20240519/1b4e7565b46241b68288ae482412a866.jpeg",
+                "description": "2021福布斯中国保险精英黄金奖"
+            },
+            {
+                "id": 19,
+                "a_id": "3",
+                "type": 4,
+                "file_url": "https://q3.itc.cn/q_70/images03/20240519/1b4e7565b46241b68288ae482412a866.jpeg",
+                "description": ""
+            }
+        ],
+        "product": [
+            {
+                "id": 1,
+                "type": 11,
+                "product_name": "长相伴（传世版）终身寿险",
+                "product_img_url": [
+                    "@image(300x300)"
+                ],
+                "price": 30000,
+                "visit_uv": 2,
+                "insert_time": "2024-07-04T03:18:40.000Z",
+                "productIntroduction": "有效保额每年3%递增"
+            },
+            {
+                "id": 23,
+                "type": 11,
+                "product_name": "幸福医疗险",
+                "product_img_url": [
+                    "@image(300x300)"
+                ],
+                "price": 20000,
+                "visit_uv": 0,
+                "insert_time": "2024-07-10T10:09:50.000Z",
+                "productIntroduction": "有效保额每年3%递增"
+            },
+            {
+                "id": 17,
+                "type": 1,
+                "product_name": "1V1明星咨询服务",
+                "product_img_url": [
+                    "@image(300x300)"
+                ],
+                "price": 20000,
+                "visit_uv": 0,
+                "insert_time": "2024-07-04T03:27:45.000Z",
+                "productIntroduction": "有效保额每年3%递增"
+            }
+        ],
+        "visitInfo": {
+            "visit_uv": "2",
+            "recent_visit": [
+                {
+                    "u_id": 1,
+                    "name": "彭文涛",
+                    "nickname": "pp",
+                    "avatar": "https://q3.itc.cn/q_70/images03/20240519/1b4e7565b46241b68288ae482412a866.jpeg"
+                },
+                {
+                    "u_id": 2,
+                    "name": "彭文涛",
+                    "nickname": "pp",
+                    "avatar": "https://q3.itc.cn/q_70/images03/20240519/1b4e7565b46241b68288ae482412a866.jpeg"
+                }
+            ]
+        },
+        "introduce": "以我之口，携我之心，传递幸福使命，用心服务千万家。"
+    }
+}

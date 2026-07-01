@@ -1,0 +1,28 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "a_id": 4,
+        "phone": "13088888888",
+        "name": "@cname",
+        "id_card": "439138198209222894",
+        "id_card_type|1-2": 1,
+        "company": "中国平安保险",
+        "entry_time": "2024-10-12T16:00:00.000Z",
+        "bus_card_url": "@image(200x200)",
+        "bus_license_url": "@image(200x200)",
+        "rank": "银行经理",
+        "doc|1-10": [
+            {
+                "id": 23,
+                "a_id": "4",
+                "type|3-4": 4,
+                "sub_type": null,
+                "file_url|1-9": [
+                    "@image(200x200)"
+                ],
+                "description": null
+            }
+        ]
+    }
+}

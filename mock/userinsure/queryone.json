@@ -1,0 +1,25 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "id": 18,
+        "u_id": 4,
+        "a_id": null,
+        "insured_name": "刘帆",
+        "relation": "孩子",
+        "id_card": 441723198605145644,
+        "insure_company_name": "爱心人寿保险股份有限公司",
+        "product_name": "爱心人寿团体定期寿险",
+        "insure_type": "人寿保险",
+        "pay_type": "10年",
+        "pay_during_year": "7",
+        "premium": "457300.00",
+        "insure_amount": "437500.00",
+        "deadline": "2036-04-01",
+        "insure_id": "775422153568",
+        "effective_date": "2024-09-14",
+        "notes": "备注内容内容内容内容内容",
+        "doc": [],
+        "insert_time": "2024-09-05T02:44:47.000Z"
+    }
+}

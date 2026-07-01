@@ -1,0 +1,204 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "userInfo": {
+            "a_id": 35,
+            "im_user_id": "agent-11111111129-development",
+            "phone": "11111111129",
+            "name": "倪制来",
+            "gender": 1,
+            "user_type": 3,
+            "deadline": null,
+            "introduce": "以我之口，携我之心，传递幸福使命，用心服务千万家擅长，家庭保障对话和年金险个性化配置。",
+            "company": "利安人寿保险股份有限公司",
+            "entry_time": "2023-05-21T16:00:00.000Z",
+            "service_score": "3.40",
+            "remark_num": 0,
+            "service_uv": "981",
+            "work_year": 1,
+            "bus_card_url": "https://img2.baidu.com/it/u=746752777,2215543663&fm=253&fmt=auto&app=138&f=JPEG?w=400&h=400",
+            "bus_license_url": "https://img0.baidu.com/it/u=2556718688,3268026255&fm=253&fmt=auto&app=138&f=JPEG?w=400&h=400",
+            "bus_license_code": "511386514010",
+            "rank": "区域经理",
+            "tags": [
+                "年金险",
+                "热情",
+                "‌INFJ"
+            ],
+            "avatar": "https://img0.baidu.com/it/u=3664694020,3087873098&fm=253&fmt=auto&app=138&f=JPEG?w=380&h=380",
+            "province": null,
+            "city": "深圳市",
+            "area": null,
+            "get_uv": 901,
+            "latitude": "22.542800",
+            "longitude": "114.058000",
+            "altitude": null,
+            "regular_online_interval": null,
+            "online_status": 0,
+            "doc": [
+                {
+                    "id": 118,
+                    "a_id": "35",
+                    "type": 1,
+                    "sub_type": "本科",
+                    "file_url": [
+                        "https://c-ssl.dtstatic.com/uploads/blog/202208/13/20220813023227_f38a9.thumb.1000_0.jpg",
+                        "https://c-ssl.dtstatic.com/uploads/blog/202211/25/20221125225330_64c03.thumb.1000_0.jpeg"
+                    ],
+                    "description": null
+                },
+                {
+                    "id": 119,
+                    "a_id": "35",
+                    "type": 2,
+                    "sub_type": "85%-90%",
+                    "file_url": [
+                        "https://img1.baidu.com/it/u=203898371,3673388904&fm=253&fmt=auto&app=138&f=JPEG?w=400&h=400",
+                        "https://img2.baidu.com/it/u=716676550,2811364539&fm=253&fmt=auto&app=120&f=JPEG?w=380&h=380"
+                    ],
+                    "description": null
+                },
+                {
+                    "id": 120,
+                    "a_id": "35",
+                    "type": 3,
+                    "sub_type": "仅MDRT",
+                    "file_url": [
+                        "https://img0.baidu.com/it/u=3664694020,3087873098&fm=253&fmt=auto&app=138&f=JPEG?w=380&h=380",
+                        "https://img1.baidu.com/it/u=1522912682,233085823&fm=253&fmt=auto&app=138&f=JPEG?w=380&h=380"
+                    ],
+                    "description": null
+                },
+                {
+                    "id": 121,
+                    "a_id": "35",
+                    "type": 4,
+                    "sub_type": null,
+                    "file_url": [
+                        "https://c-ssl.dtstatic.com/uploads/blog/202211/25/20221125225330_64c03.thumb.1000_0.jpeg",
+                        "https://img1.baidu.com/it/u=230059354,1447043241&fm=253&fmt=auto&app=138&f=JPEG?w=380&h=380"
+                    ],
+                    "description": null
+                },
+                {
+                    "id": 122,
+                    "a_id": "35",
+                    "type": 5,
+                    "sub_type": "6万-12万",
+                    "file_url": [
+                        "https://img2.baidu.com/it/u=746752777,2215543663&fm=253&fmt=auto&app=138&f=JPEG?w=400&h=400",
+                        "https://img0.baidu.com/it/u=3427367642,4153623494&fm=253&fmt=auto&app=138&f=JPEG?w=400&h=400"
+                    ],
+                    "description": null
+                }
+            ],
+            "honor": [
+                "MDRT证书"
+            ]
+        },
+        "impression": [
+            {
+                "id": 1,
+                "impression": "服务热情",
+                "like_count": "12",
+                "is_like": false
+            },
+            {
+                "id": 2,
+                "impression": "靠谱",
+                "like_count": "2",
+                "is_like": true
+            },
+            {
+                "id": 3,
+                "impression": "业务能力强",
+                "like_count": "2",
+                "is_like": true
+            },
+            {
+                "id": 4,
+                "impression": "效率高",
+                "like_count": "5",
+                "is_like": false
+            }
+        ],
+        "recommendProduct": [
+            {
+                "id": 179,
+                "a_id": 35,
+                "type": "人寿保险-两全保险",
+                "is_free": 1,
+                "insure_company_name": "中宏人寿保险有限公司",
+                "product_name": "中宏陪伴成长年金保险",
+                "first_year_premium": null,
+                "insure_amount": null,
+                "insure_time_scope": null,
+                "wait_time": null,
+                "pay_type": null,
+                "insure_responsibility": null,
+                "hesitate_time": null,
+                "term_file_url": null,
+                "product_img_url": [
+                    "https://img2.woyaogexing.com/2019/08/17/defaf5a4375943f1a2840e1edab78e0e!400x400.jpeg",
+                    "https://c-ssl.dtstatic.com/uploads/blog/202211/25/20221125225330_64c03.thumb.1000_0.jpeg"
+                ],
+                "risk_warn_content": null,
+                "price": 24730,
+                "is_free_current": 0,
+                "visit_uv": 0,
+                "insert_time": "2024-08-23T09:02:30.000Z"
+            },
+            {
+                "id": 178,
+                "a_id": 35,
+                "type": "年金保险",
+                "is_free": 0,
+                "insure_company_name": "民生人寿保险股份有限公司",
+                "product_name": "民生鑫满堂（少儿版）年金保险（分红型）",
+                "first_year_premium": null,
+                "insure_amount": null,
+                "insure_time_scope": null,
+                "wait_time": null,
+                "pay_type": null,
+                "insure_responsibility": null,
+                "hesitate_time": null,
+                "term_file_url": null,
+                "product_img_url": [
+                    "https://img0.baidu.com/it/u=221312871,1098542298&fm=253&fmt=auto&app=138&f=JPEG?w=380&h=380",
+                    "https://img1.baidu.com/it/u=203898371,3673388904&fm=253&fmt=auto&app=138&f=JPEG?w=400&h=400"
+                ],
+                "risk_warn_content": null,
+                "price": 38177,
+                "is_free_current": 0,
+                "visit_uv": 0,
+                "insert_time": "2024-08-23T09:02:30.000Z"
+            },
+            {
+                "id": 177,
+                "a_id": 35,
+                "type": "人寿保险",
+                "is_free": 0,
+                "insure_company_name": "大家人寿保险股份有限公司",
+                "product_name": "大家附加投保人豁免保险费重大疾病保险",
+                "first_year_premium": null,
+                "insure_amount": null,
+                "insure_time_scope": null,
+                "wait_time": null,
+                "pay_type": null,
+                "insure_responsibility": null,
+                "hesitate_time": null,
+                "term_file_url": null,
+                "product_img_url": [
+                    "https://img0.baidu.com/it/u=1952413327,608357168&fm=253&fmt=auto&app=138&f=JPEG?w=450&h=450",
+                    "https://c-ssl.dtstatic.com/uploads/blog/202208/13/20220813023227_f38a9.thumb.1000_0.jpg"
+                ],
+                "risk_warn_content": null,
+                "price": 43224,
+                "is_free_current": 0,
+                "visit_uv": 0,
+                "insert_time": "2024-08-23T09:02:30.000Z"
+            }
+        ]
+    }
+}

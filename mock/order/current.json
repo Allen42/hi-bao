@@ -1,0 +1,12 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "type": 1,
+        "a_id": 4,
+        "u_id": 3,
+        "status": 1,
+        "order_id": 3420240903182802,
+        "chat_latest_timestamp": 1725359333349
+    }
+}

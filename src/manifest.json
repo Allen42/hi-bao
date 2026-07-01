@@ -1,0 +1,97 @@
+{
+    "name": "Hi保",
+    "appid": "",
+    "description": "Hi保-保险平台的代理人端和客户端应用",
+    "versionName": "1.0.0",
+    "versionCode": "100",
+    "transformPx": false,
+    "networkTimeout": {
+        "request": 15000,
+        "downloadFile": 30000,
+        "uploadFile": 30000
+    },
+    "app-plus": {
+        "usingComponents": true,
+        "nvueStyleCompiler": "uni-app",
+        "compilerVersion": 3,
+        "splashscreen": {
+            "alwaysShowBeforeRender": true,
+            "waiting": true,
+            "autoclose": true,
+            "delay": 0
+        },
+        "modules": {},
+        "distribute": {
+            "android": {
+                "permissions": [
+                    "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\"/>",
+                    "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_LOGS\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.GET_ACCOUNTS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
+                    "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>"
+                ]
+            },
+            "ios": {},
+            "sdkConfigs": {}
+        }
+    },
+    "quickapp": {},
+    "mp-weixin": {
+        "appid": "",
+        "setting": {
+            "urlCheck": false,
+            "es6": false,
+            "postcss": false,
+            "minified": false,
+            "minifyWXSS": false,
+            "minifyWXML": false,
+            "swc": false,
+            "autoAudits": false,
+            "compileHotReLoad": true,
+            "bigPackageSizeSupport": true,
+            "uploadWithSourceMap": false,
+            "ignoreCodeQuality": true,
+            "useMultiFrameRuntime": true,
+            "useApiHook": false,
+            "showES6CompileOption": false,
+            "ignoreUploadUnusedFiles": false,
+            "ignoreDevUnusedFiles": false,
+            "uglifyFileName": false
+        },
+        "permission": {
+            "scope.userLocation": {
+                "desc": "将获取你的具体位置信息，用于查找附近的专家"
+            }
+        },
+        "requiredPrivateInfos": [
+            "getLocation"
+        ],
+        "usingComponents": true,
+        "libVersion": "3.3.5",
+        "projectname": "Hi保",
+        "mergeVirtualHostAttributes" : true
+    },
+    "mp-alipay": {
+        "usingComponents": true
+    },
+    "mp-baidu": {
+        "usingComponents": true
+    },
+    "mp-toutiao": {
+        "usingComponents": true
+    },
+    "uniStatistics": {
+        "enable": false
+    },
+    "vueVersion": "3"
+}

@@ -1,0 +1,84 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "order_id": "1320240725165708",
+        "p_id": 1,
+        "u_id": 1,
+        "a_id": 3,
+        "need_id": null,
+        "type": 2,
+        "score": 3.5,
+        "status": 3,
+        "is_reward": false,
+        "insure_id": "4111465664139778153",
+        "insure_doc": [
+            {
+                "name": "长相伴 (传世版) 终身寿险",
+                "path": "https://cos.yzjtech.com/hi/990373b9bdef4916b61f9c21f2ea3b46.docx"
+            }
+        ],
+        "insure_doc_upload_time": "2024-07-25T16:57:09.000Z",
+        "price": 29.9,
+        "remark": "",
+        "remark_time": "2024-07-25T08:57:09.000Z",
+        "remark_remain_update_cot": 1,
+        "insert_time": "2024-07-25T08:57:09.000Z",
+        "product": {
+            "id": 1,
+            "product_name": "长相伴（传世版）终身寿险",
+            "product_img_url": ["@image(300x300)"]
+        },
+        "user": {
+            "u_id": 1,
+            "im_user_id": "user-13510787028",
+            "phone": "13510787028",
+            "name": "@cname",
+            "gender": 1,
+            "nickname": "@cname",
+            "avatar": "https://q3.itc.cn/q_70/images03/20240519/1b4e7565b46241b68288ae482412a866.jpeg",
+            "assure_rate": {
+                "重疾险": 0.32,
+                "医疗险": 2,
+                "身故险": 5.38,
+                "意外险": 2.15,
+                "年金险": 0
+            },
+            "city": "深圳市",
+            "address": null,
+            "birthday": "1996-10-19"
+        },
+        "agent": {
+            "a_id": 3,
+            "im_user_id": "agent-13510787028",
+            "phone": "13510787028",
+            "name": "@cname",
+            "gender": null,
+            "user_type": 3,
+            "deadline": "2025-08-14T07:53:47.000Z",
+            "company": "柚子街科技有限公司",
+            "entry_time": "2024-10-10T16:00:00.000Z",
+            "service_score": "3.25",
+            "remark_num": 1,
+            "service_uv": null,
+            "work_year": 3,
+            "bus_card_url": "",
+            "bus_license_url": "",
+            "bus_license_code": "",
+            "rank": null,
+            "tags": [
+                "热情",
+                "射手座",
+                "ENTP"
+            ],
+            "avatar": null,
+            "province": "广东省",
+            "city": "深圳市",
+            "area": "南山区",
+            "get_uv": 0,
+            "latitude": "22.532680",
+            "longitude": "113.944911",
+            "altitude": 10
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "u_id": 2,
+        "im_user_id": "user-13800008888",
+        "phone": "13800008888",
+        "name": "@cname",
+        "gender": null,
+        "nickname": "@cname",
+        "avatar": "@image(60x60)",
+        "address": null,
+        "birthday": null,
+        "visit_cot": "3",
+        "is_star": 1,
+        "deal_product": "长相伴（传世版）终身寿险",
+        "notes": "这是个聪明的家伙",
+        "last_chat_time": "2024-07-31T11:13:47.000Z",
+        "intent_product": "意外保险",
+        "source": "1V1咨询",
+        "family_size": null
+    }
+}

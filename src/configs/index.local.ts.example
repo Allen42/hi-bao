@@ -1,0 +1,9 @@
+/**
+ * index.local.ts 文件优先级比 index.ts 高，该文件导出的配置会覆盖 index.ts 中的同名配置。
+ * index.local.ts 不会成为 Git 的跟踪文件。
+ * 除了 index.ts 之外，其他文件不要直接导入 index.local.ts 文件
+ * index.local.ts.example 是 index.local.ts 的默认模板。
+ * */
+export default {
+
+}

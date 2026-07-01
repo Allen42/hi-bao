@@ -1,0 +1,96 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": [
+        {
+            "city": "深圳市",
+            "a_id": 4,
+            "user_type": 1,
+            "p_id": 2,
+            "product_name": "长相伴（传世版）终身寿险",
+            "type": 11,
+            "product_img_url": [
+                "https://img2.baidu.com/it/u=2718134504,858860786&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=720"
+            ],
+            "price": 30000,
+            "recommendReason": [
+                {
+                    "text": "您的保障指數缺少医疗险保障",
+                    "highLight": "缺少医疗险保障"
+                },
+                {
+                    "text": "您的医疗险保障小于平均值",
+                    "highLight": "小于平均值"
+                }
+            ],
+            "mate_degree": 1,
+            "agent": {
+                "name": "郭予鹏",
+                "bus_card_url": "https://cos.yzjtech.com/hi/3cb7e5abb57d4ef0b3c0d43c7e0b0a31.png",
+                "im_user_id": "agent-13022055945",
+                "service_score": "1.80",
+                "tags": null
+            }
+        },
+        {
+            "city": "深圳市",
+            "a_id": 5,
+            "user_type": 1,
+            "p_id": 10,
+            "product_name": "长相伴（传世版）终身寿险",
+            "type": 12,
+            "product_img_url": [
+                "https://img2.baidu.com/it/u=2718134504,858860786&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=720"
+            ],
+            "price": 30000,
+            "recommendReason": [
+                {
+                    "text": "您的保障指數缺少意外险保障",
+                    "highLight": "缺少意外险保障"
+                },
+                {
+                    "text": "您的意外险保障小于平均值",
+                    "highLight": "小于平均值"
+                }
+            ],
+            "mate_degree": 1,
+            "agent": {
+                "name": null,
+                "bus_card_url": "https://cos.yzjtech.com/hi/3cb7e5abb57d4ef0b3c0d43c7e0b0a31.png",
+                "im_user_id": "agent-15916459468",
+                "service_score": "1.00",
+                "tags": null
+            }
+        },
+        {
+            "city": "深圳市",
+            "a_id": 5,
+            "user_type": 1,
+            "p_id": 9,
+            "product_name": "长相伴（传世版）终身寿险",
+            "type": 13,
+            "product_img_url": [
+                "https://img2.baidu.com/it/u=2718134504,858860786&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=720"
+            ],
+            "price": 30000,
+            "recommendReason": [
+                {
+                    "text": "您的保障指數缺少重疾险保障",
+                    "highLight": "缺少重疾险保障"
+                },
+                {
+                    "text": "您的重疾险保障小于平均值",
+                    "highLight": "小于平均值"
+                }
+            ],
+            "mate_degree": 1,
+            "agent": {
+                "name": null,
+                "bus_card_url": "https://cos.yzjtech.com/hi/3cb7e5abb57d4ef0b3c0d43c7e0b0a31.png",
+                "im_user_id": "agent-15916459468",
+                "service_score": "1.00",
+                "tags": null
+            }
+        }
+    ]
+}

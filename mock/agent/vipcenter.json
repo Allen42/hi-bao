@@ -1,0 +1,39 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "info": {
+            "a_id": 5,
+            "name": "郭洽彬",
+            "user_type": 3,
+            "deadline": "2026-08-14 15:53:47",
+            "avatar": null
+        },
+        "vipList": [
+            {
+                "good_id": 1,
+                "good_type": 1,
+                "good_name": "初级会员",
+                "duration": 365,
+                "price": 36500,
+                "user_type": 1
+            },
+            {
+                "good_id": 2,
+                "good_type": 1,
+                "good_name": "高级会员",
+                "duration": 365,
+                "price": 129900,
+                "user_type": 2
+            },
+            {
+                "good_id": 3,
+                "good_type": 1,
+                "good_name": "超级会员",
+                "duration": 365,
+                "price": 299900,
+                "user_type": 3
+            }
+        ]
+    }
+}

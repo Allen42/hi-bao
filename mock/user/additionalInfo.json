@@ -1,0 +1,19 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "u_id": 2,
+        "annual_income": null,
+        "social_security": "有",
+        "commercial_medical_insurance": "有",
+        "overseas_medical_insurance": "无",
+        "monthly_basic_living_expenses": "0.4-0.8万",
+        "expected_child_education_expenses": "10-30万",
+        "expected_parent_support_expenses": "5-15万",
+        "yearly_child_education_expenses": "1-3万",
+        "yearly_olde_age_expenses": "1-3万",
+        "household_debt": "10-30万",
+        "had_annuity_amount": "4000",
+        "expected_month_receive_amount": "4000"
+    }
+}

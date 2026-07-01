@@ -1,0 +1,34 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "agent": {
+            "regular_online_interval": "00:00-04:00",
+            "radar_status": 1
+        },
+        "rob_date_limit": 6,
+        "rob_hour_limit": 3,
+        "total_robbed_cot": 0,
+        "hour_robbed_cot": 0,
+        "can_unlock": true,
+        "list|0-10": [
+            {
+                "need_id": 31,
+                "u_id": 2,
+                "im_user_id": "user-13022055945-development",
+                "name": "@cname",
+                "phone": "13800008888",
+                "nickname": "测试账号1",
+                "avatar": null,
+                "latitude": "39.909088",
+                "longitude": "116.297643",
+                "altitude": 0,
+                "insured_people": "家人",
+                "insure_type": "意外",
+                "post": "公务员",
+                "publish_time": "@datetime",
+                "distance": 11.120178578852856
+            }
+        ]
+    }
+}

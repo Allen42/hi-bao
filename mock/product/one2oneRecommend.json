@@ -1,0 +1,54 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": [
+        {
+            "city": "深圳市",
+            "a_id": 4,
+            "user_type": 1,
+            "p_id": 18,
+            "product_name": "1V1明星咨询服务",
+            "type": 1,
+            "product_img_url": [
+                "https://pic2.zhimg.com/v2-37323725d6d625d040522df2324dd781_r.jpg"
+            ],
+            "agent": {
+                "bus_card_url": "https://cos.yzjtech.com/hi/3cb7e5abb57d4ef0b3c0d43c7e0b0a31.png",
+                "im_user_id": "agent-13022055945",
+                "service_score": "1.80"
+            }
+        },
+        {
+            "city": "深圳市",
+            "a_id": 4,
+            "user_type": 1,
+            "p_id": 25,
+            "product_name": "1V1明星咨询服务",
+            "type": 1,
+            "product_img_url": [
+                "https://cos.yzjtech.com/hi/b9fd70509c4b453f8367002ae02e320b.png"
+            ],
+            "agent": {
+                "bus_card_url": "https://cos.yzjtech.com/hi/3cb7e5abb57d4ef0b3c0d43c7e0b0a31.png",
+                "im_user_id": "agent-13022055945",
+                "service_score": "1.80"
+            }
+        },
+        {
+            "city": "深圳市",
+            "a_id": 5,
+            "user_type": 1,
+            "p_id": 19,
+            "product_name": "1V1明星咨询服务",
+            "type": 1,
+            "product_img_url": [
+                "https://pic2.zhimg.com/v2-37323725d6d625d040522df2324dd781_r.jpg"
+            ],
+            "agent": {
+                "bus_card_url": null,
+                "im_user_id": "agent-15916459468",
+                "service_score": "1.00"
+            }
+        }
+    ]
+}

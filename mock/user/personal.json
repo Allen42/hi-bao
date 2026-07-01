@@ -1,0 +1,32 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "userInfo": {
+            "u_id": 2,
+            "phone": "13800008888",
+            "name": "@cname",
+            "id_card": "445121199907244519",
+            "nickname": "Hibao88er7n",
+            "avatar": null,
+            "assure_rate": {
+                "重疾险": 0,
+                "医疗险": 2,
+                "身故险": 0,
+                "意外险": 0,
+                "年金险": 0
+            },
+            "province": "广东省",
+            "city": "深圳市",
+            "area": "南山区",
+            "latitude": "22.538443",
+            "longitude": "113.963782",
+            "assure_score": 56
+        },
+        "productRecord": [],
+        "orderInfo": {
+            "notremark_cot": 2,
+            "inprocess_cot": 0
+        }
+    }
+}

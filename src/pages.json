@@ -1,0 +1,810 @@
+{
+    "pages": [
+        {
+            "path": "pages/client-side/home/index",
+            "style": {
+                "navigationBarTitleText": "首页",
+                "navigationStyle": "custom",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/client-side/requirement-publishing/index",
+            "style": {
+                "navigationBarTitleText": "发布需求",
+                "navigationStyle": "custom",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/client-side/service-conversation/index",
+            "style": {
+                "navigationBarTitleText": "服务对话",
+                "navigationStyle": "custom",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/client-side/personal-center/index",
+            "style": {
+                "navigationBarTitleText": "我的",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/agent-side/home/index",
+            "style": {
+                "navigationBarTitleText": "Hi保",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/agent-side/receive-order/index",
+            "style": {
+                "navigationBarTitleText": "抢单",
+                "navigationStyle": "custom",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/agent-side/customer-list/index",
+            "style": {
+                "navigationBarTitleText": "客户列表",
+                "navigationStyle": "custom",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/agent-side/conversations/index",
+            "style": {
+                "navigationBarTitleText": "消息列表",
+                "navigationStyle": "custom",
+                "disableScroll": true
+            }
+        }
+    ],
+    "subPackages": [
+        {
+            "root": "packages/client-side/account",
+            "pages": [
+                {
+                    "path": "real-name-authentication/index",
+                    "style": {
+                        "navigationBarTitleText": "实名认证"
+                    }
+                },
+                {
+                    "path": "modify-personal-info/index",
+                    "style": {
+                        "navigationBarTitleText": "修改资料",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "wechat-mini-program-phone-number-authentication/index",
+                    "style": {
+                        "navigationBarTitleText": "登录",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "message-subscription/index",
+                    "style": {
+                        "navigationBarTitleText": "消息订阅",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "supplementary-info/index",
+                    "style": {
+                        "navigationBarTitleText": "补充资料",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                }
+            ]
+        },
+        {
+            "root": "packages/client-side/order",
+            "pages": [
+                {
+                    "path": "client-orders/index",
+                    "style": {
+                        "navigationBarTitleText": "订单",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "client-order-detail/index",
+                    "style": {
+                        "navigationBarTitleText": "订单详情",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "add-policy/index",
+                    "style": {
+                        "navigationBarTitleText": "添加保单",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "policies/index",
+                    "style": {
+                        "navigationBarTitleText": "保单",
+                        "disableScroll": true,
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "policy-detail/index",
+                    "style": {
+                        "navigationBarTitleText": "保单详情",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "protection-index-detail/index",
+                    "style": {
+                        "navigationBarTitleText": "保障指数",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "good-articles-detail/index",
+                    "style": {
+                        "navigationBarTitleText": "文章详情"
+                    }
+                }
+
+            ]
+        },
+        {
+            "root": "packages/client-side/requirement",
+            "pages": [
+                {
+                    "path": "requirement-submit/index",
+                    "style": {
+                        "navigationBarTitleText": "发布需求",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "demand-management/index",
+                    "style": {
+                        "navigationBarTitleText": "需求管理",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "insurance-completion-recommendations/index",
+                    "style": {
+                        "navigationBarTitleText": "保障补全推荐",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "one-to-one-expert-consultation/index",
+                    "style": {
+                        "navigationBarTitleText": "1v1专家咨询",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "star-agents/index",
+                    "style": {
+                        "navigationBarTitleText": "明星代理人",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "nearby-experts/index",
+                    "style": {
+                        "navigationBarTitleText": "身边的专家",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                }
+            ]
+        },
+        {
+            "root": "packages/client-side/session",
+            "pages": [
+                {
+                    "path": "conversation-window/index",
+                    "style": {
+                        "navigationBarTitleText": "服务对话",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "contact-information/index",
+                    "style": {
+                        "navigationBarTitleText": "专家资料",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "agent-products/index",
+                    "style": {
+                        "navigationBarTitleText": "专家资料",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "product-detail/index",
+                    "style": {
+                        "navigationBarTitleText": "产品详情",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "product-info/index",
+                    "style": {
+                        "navigationBarTitleText": "",
+                        "disableScroll": true
+                    }
+                }
+            ]
+        },
+        {
+            "root": "packages/agent-side/order",
+            "pages": [
+                {
+                    "path": "agent-order-detail/index",
+                    "style": {
+                        "navigationBarTitleText": "订单详情"
+                    }
+                },
+                {
+                    "path": "order-policy-details/index",
+                    "style": {
+                        "navigationBarTitleText": "保单详情",
+                        "softinputMode": "adjustResize"
+                    }
+                },
+                {
+                    "path": "agent-orders/index",
+                    "style": {
+                        "navigationBarTitleText": "订单",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "trading-board/index",
+                    "style": {
+                        "navigationBarTitleText": "交易数据",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "good-articles-for-win-the-customer/index",
+                    "style": {
+                        "navigationBarTitleText": "获客好文",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "good-articles-detail/index",
+                    "style": {
+                        "navigationBarTitleText": "文章详情"
+                    }
+                }
+            ]
+        },
+        {
+            "root": "packages/agent-side/account",
+            "pages": [
+                {
+                    "path": "professional-accreditation/index",
+                    "style": {
+                        "navigationBarTitleText": "专业认证"
+                    }
+                },
+                {
+                    "path": "professional-accreditation-review/index",
+                    "style": {
+                        "navigationBarTitleText": "专业认证",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "professional-accreditation-replenish/index",
+                    "style": {
+                        "navigationBarTitleText": "专业认证",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "real-name-authentication/index",
+                    "style": {
+                        "navigationBarTitleText": "实名认证"
+                    }
+                },
+                {
+                    "path": "real-name-authentication-success/index",
+                    "style": {
+                        "navigationBarTitleText": "实名认证",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "membership-activation/index",
+                    "style": {
+                        "navigationBarTitleText": "开通会员",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "membership-center/index",
+                    "style": {
+                        "navigationBarTitleText": "会员中心",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "wechat-mini-program-phone-number-authentication/index",
+                    "style": {
+                        "navigationBarTitleText": "登录",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "my-business-card/index",
+                    "style": {
+                        "navigationBarTitleText": "我的名片",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "settings/index",
+                    "style": {
+                        "navigationBarTitleText": "设置"
+                    }
+                },
+                {
+                    "path": "visitor-data/index",
+                    "style": {
+                        "navigationBarTitleText": "访客数据",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "message-subscription/index",
+                    "style": {
+                        "navigationBarTitleText": "消息订阅",
+                        "navigationStyle": "custom"
+                    }
+                }
+            ]
+        },
+        {
+            "root": "packages/agent-side/finance",
+            "pages": [
+                {
+                    "path": "my-wallet/index",
+                    "style": {
+                        "navigationBarTitleText": "我的钱包",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "income-detail/index",
+                    "style": {
+                        "navigationBarTitleText": "收入明细",
+                        "navigationStyle": "custom"
+                    }
+                }
+            ]
+        },
+        {
+            "root": "packages/agent-side/product",
+            "pages": [
+                {
+                    "path": "create-consulting-service/index",
+                    "style": {
+                        "navigationBarTitleText": "1V1明星咨询服务"
+                    }
+                },
+                {
+                    "path": "create-insurance-product/index",
+                    "style": {
+                        "navigationBarTitleText": "在售保险产品详情"
+                    }
+                },
+                {
+                    "path": "shelf-management/index",
+                    "style": {
+                        "navigationBarTitleText": "货架管理",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "product-detail/index",
+                    "style": {
+                        "navigationBarTitleText": "产品详情",
+                        "disableScroll": true,
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "product-info/index",
+                    "style": {
+                        "navigationBarTitleText": "",
+                        "disableScroll": true
+                    }
+                }
+            ]
+        },
+        {
+            "root": "packages/agent-side/transaction",
+            "pages": [
+                {
+                    "path": "advisory-dialogue/index",
+                    "style": {
+                        "navigationBarTitleText": "咨询对话",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "customer-information-details/index",
+                    "style": {
+                        "navigationBarTitleText": "客户信息详情"
+                    }
+                }
+            ]
+        },
+        {
+            "root": "packages/common",
+            "pages": [
+                {
+                    "path": "about-us/index",
+                    "style": {
+                        "navigationBarTitleText": "关于",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "suggestion-and-feedback-agent/index",
+                    "style": {
+                        "navigationBarTitleText": "意见反馈",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "suggestion-and-feedback-client/index",
+                    "style": {
+                        "navigationBarTitleText": "意见反馈",
+                        "navigationStyle": "custom",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "skip-blank-page/index",
+                    "style": {
+                        "navigationBarTitleText": "",
+                        "disableScroll": true
+                    }
+                },
+                {
+                    "path": "webView/index",
+                    "style": {
+                        "navigationBarTitleText": ""
+                    }
+                }
+            ]
+        }
+    ],
+    "globalStyle": {
+        "navigationBarTextStyle": "black",
+        "navigationBarBackgroundColor": "#ffffff",
+        "backgroundColor": "#F6F7FA"
+    },
+    "tabBar": {
+        "color": "#061425",
+        "selectedColor": "#06C6D6",
+        "borderStyle": "white",
+        "list": [
+            {
+                "text": "首页",
+                "pagePath": "pages/agent-side/home/index",
+                "iconPath": "static/TabBar/home.png",
+                "selectedIconPath": "static/TabBar/home_active.png"
+            },
+            {
+                "text": "抢单",
+                "pagePath": "pages/agent-side/receive-order/index",
+                "iconPath": "static/TabBar/order.png",
+                "selectedIconPath": "static/TabBar/order_active.png"
+            },
+            {
+                "text": "客户列表",
+                "pagePath": "pages/agent-side/customer-list/index",
+                "iconPath": "static/TabBar/customers.png",
+                "selectedIconPath": "static/TabBar/customers_active.png"
+            },
+            {
+                "text": "消息",
+                "pagePath": "pages/agent-side/conversations/index",
+                "iconPath": "static/TabBar/message.png",
+                "selectedIconPath": "static/TabBar/message_active.png"
+            },
+            {
+                "text": "首页",
+                "pagePath": "pages/client-side/home/index",
+                "iconPath": "static/TabBar/home.png",
+                "selectedIconPath": "static/TabBar/home_active.png"
+            },
+            {
+                "text": "发布需求",
+                "pagePath": "pages/client-side/requirement-publishing/index",
+                "iconPath": "static/TabBar/requirement.png",
+                "selectedIconPath": "static/TabBar/requirement_active.png"
+            },
+            {
+                "text": "对话",
+                "pagePath": "pages/client-side/service-conversation/index",
+                "iconPath": "static/TabBar/session.png",
+                "selectedIconPath": "static/TabBar/session_active.png"
+            },
+            {
+                "text": "我的",
+                "pagePath": "pages/client-side/personal-center/index",
+                "iconPath": "static/TabBar/personal.png",
+                "selectedIconPath": "static/TabBar/personal_active.png"
+            }
+        ]
+    },
+    "condition": {
+        "list": [
+            {
+                "name": "首页（客户）",
+                "path": "pages/client-side/home/index"
+            },
+            {
+                "name": "需求发布（客户）",
+                "path": "pages/client-side/requirement-publishing/index"
+            },
+            {
+                "name": "服务对话（客户）",
+                "path": "pages/client-side/service-conversation/index"
+            },
+            {
+                "name": "个人中心（客户）",
+                "path": "pages/client-side/personal-center/index"
+            },
+            {
+                "name": "实名认证（客户）",
+                "path": "packages/client-side/account/real-name-authentication/index"
+            },
+            {
+                "name": "修改个人信息（客户）",
+                "path": "packages/client-side/account/modify-personal-info/index"
+            },
+            {
+                "name": "手机号认证登录（客户）",
+                "path": "packages/client-side/account/wechat-mini-program-phone-number-authentication/index"
+            },
+            {
+                "name": "消息订阅（客户）",
+                "path": "packages/client-side/account/message-subscription/index"
+            },
+            {
+                "name": "补充资料（客户）",
+                "path": "packages/client-side/account/supplementary-info/index"
+            },
+            {
+                "name": "客户订单（客户）",
+                "path": "packages/client-side/order/client-orders/index"
+            },
+            {
+                "name": "客户订单详情（客户）",
+                "path": "packages/client-side/order/client-order-detail/index",
+                "query": "orderNumber=1"
+            },
+            {
+                "name": "添加保单（客户）",
+                "path": "packages/client-side/order/add-policy/index"
+            },
+            {
+                "name": "保单（客户）",
+                "path": "packages/client-side/order/policies/index"
+            },
+            {
+                "name": "保单详情（客户）",
+                "path": "packages/client-side/order/policy-detail/index",
+                "query": "policyId=1"
+            },
+            {
+                "name": "保障指数（客户）",
+                "path": "packages/client-side/order/protection-index-detail/index"
+            },
+            {
+                "name": "发布需求（客户）",
+                "path": "packages/client-side/requirement/requirement-submit/index"
+            },
+            {
+                "name": "保障补全推荐（客户）",
+                "path": "packages/client-side/requirement/insurance-completion-recommendations/index"
+            },
+            {
+                "name": "1v1专家咨询（客户）",
+                "path": "packages/client-side/requirement/one-to-one-expert-consultation/index"
+            },
+            {
+                "name": "明星代理人（客户）",
+                "path": "packages/client-side/requirement/star-agents/index"
+            },
+            {
+                "name": "身边的专家（客户）",
+                "path": "packages/client-side/requirement/nearby-experts/index"
+            },
+            {
+                "name": "会话窗口（客户）",
+                "path": "packages/client-side/session/conversation-window/index",
+                "query": "userId=agent-13022055945"
+            },
+            {
+                "name": "专家资料（客户）",
+                "path": "packages/client-side/session/contact-information/index",
+                "query": "agentId=5"
+            },
+            {
+                "name": "专家资料-产品（客户）",
+                "path": "packages/client-side/session/agent-products/index",
+                "query": "agentId=5"
+            },
+            {
+                "name": "产品详情（客户）",
+                "path": "packages/client-side/session/product-detail/index",
+                "query": "productId=7"
+            },
+            {
+                "name": "首页（代理）",
+                "path": "pages/agent-side/home/index"
+            },
+            {
+                "name": "抢单（代理）",
+                "path": "pages/agent-side/receive-order/index"
+            },
+            {
+                "name": "客户列表（代理）",
+                "path": "pages/agent-side/customer-list/index"
+            },
+            {
+                "name": "消息列表（代理）",
+                "path": "pages/agent-side/conversations/index"
+            },
+            {
+                "name": "咨询对话（代理）",
+                "path": "packages/agent-side/transaction/advisory-dialogue/index",
+                "query": "userId=user-13510787028"
+            },
+            {
+                "name": "客户信息详情（代理）",
+                "path": "packages/agent-side/transaction/customer-information-details/index",
+                "query": "customerId=11"
+            },
+            {
+                "name": "订单详情（代理）",
+                "path": "packages/agent-side/order/agent-order-detail/index",
+                "query": "orderNumber=11"
+            },
+            {
+                "name": "订单（代理）",
+                "path": "packages/agent-side/order/agent-orders/index"
+            },
+            {
+                "name": "交易数据（代理）",
+                "path": "packages/agent-side/order/trading-board/index"
+            },
+            {
+                "name": "获客好文（代理）",
+                "path": "packages/agent-side/order/good-articles-for-win-the-customer/index"
+            },
+            {
+                "name": "文章详情",
+                "path": "packages/agent-side/order/good-articles-detail/index",
+                "query": "articleLink=https://cos.yzjtech.com/hi/article/test.html"
+            },
+            {
+                "name": "专业认证（代理）",
+                "path": "packages/agent-side/account/professional-accreditation/index"
+            },
+            {
+                "name": "实名认证（代理）",
+                "path": "packages/agent-side/account/real-name-authentication/index"
+            },
+            {
+                "name": "开通会员（代理）",
+                "path": "packages/agent-side/account/membership-activation/index"
+            },
+            {
+                "name": "会员中心（代理）",
+                "path": "packages/agent-side/account/membership-center/index"
+            },
+            {
+                "name": "手机号认证登录（代理）",
+                "path": "packages/agent-side/account/wechat-mini-program-phone-number-authentication/index"
+            },
+            {
+                "name": "我的名片（代理）",
+                "path": "packages/agent-side/account/my-business-card/index"
+            },
+            {
+                "name": "设置（代理）",
+                "path": "packages/agent-side/account/settings/index"
+            },
+            {
+                "name": "访客数据（代理）",
+                "path": "packages/agent-side/account/visitor-data/index"
+            },
+            {
+                "name": "消息订阅（代理）",
+                "path": "packages/agent-side/account/message-subscription/index"
+            },
+            {
+                "name": "我的钱包（代理）",
+                "path": "packages/agent-side/finance/my-wallet/index"
+            },
+            {
+                "name": "收入明细（代理）",
+                "path": "packages/agent-side/finance/income-detail/index",
+                "query": "tradeType=2"
+            },
+            {
+                "name": "1V1明星咨询服务（代理）",
+                "path": "packages/agent-side/product/create-consulting-service/index"
+            },
+            {
+                "name": "在售保险产品详情（代理）",
+                "path": "packages/agent-side/product/create-insurance-product/index"
+            },
+            {
+                "name": "货架管理（代理）",
+                "path": "packages/agent-side/product/shelf-management/index"
+            },
+            {
+                "name": "产品详情（代理）",
+                "path": "packages/agent-side/product/product-detail/index",
+                "query": "productId=7"
+            },
+            {
+                "name": "关于（通用）",
+                "path": "packages/common/about-us/index"
+            },
+            {
+                "name": "意见反馈（通用）",
+                "path": "packages/common/suggestion-and-feedback-agent/index"
+            },
+            {
+                "name": "跳转空白页（通用）",
+                "path": "packages/common/skip-blank-page/index"
+            }
+        ]
+    },
+    "navigateToMiniProgramAppIdList": ["wx2cc7f5ec93e3e106", "wxf0a2610c94243e33"]
+}

@@ -1,0 +1,48 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "list": [
+            {
+                "id": 1,
+                "type": 11,
+                "product_name": "长相伴（传世版）终身寿险",
+                "product_img_url": [
+                    "https://img2.baidu.com/it/u=2718134504,858860786&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=720"
+                ],
+                "price": 30000,
+                "visit_uv": 2,
+                "insert_time": "2024-07-04T03:18:40.000Z",
+                "productIntroduction": "有效保额每年3%递增"
+            },
+            {
+                "id": 23,
+                "type": 11,
+                "product_name": "幸福医疗险",
+                "product_img_url": [
+                    "https://img2.baidu.com/it/u=2718134504,858860786&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=720"
+                ],
+                "price": 20000,
+                "visit_uv": 0,
+                "insert_time": "2024-07-10T10:09:50.000Z",
+                "productIntroduction": "有效保额每年3%递增"
+            },
+            {
+                "id": 17,
+                "type": 1,
+                "product_name": "1V1明星咨询服务",
+                "product_img_url": [
+                    "https://pic2.zhimg.com/v2-37323725d6d625d040522df2324dd781_r.jpg"
+                ],
+                "price": 20000,
+                "visit_uv": 0,
+                "insert_time": "2024-07-04T03:27:45.000Z",
+                "productIntroduction": "有效保额每年3%递增"
+            }
+        ],
+        "pagination": {
+            "current": 1,
+            "pageSize": 10
+        }
+    }
+}

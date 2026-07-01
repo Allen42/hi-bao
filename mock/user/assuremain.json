@@ -1,0 +1,65 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "userInfo": {
+            "u_id": 1,
+            "name": "彭文涛",
+            "nickname": "pp",
+            "assure_rate": {
+                "重疾险": 0.32,
+                "医疗险": 2,
+                "身故险": 5.38,
+                "意外险": 3.15,
+                "年金险": 0
+            },
+            "city": "深圳市",
+            "assure_score": 10,
+            "insure_cot": 4
+        },
+        "weakRecommend": [
+            {
+                "insure_type": "重疾险",
+                "recommendAgent": {
+                    "name": "冯圜卜",
+                    "bus_card_url": "https://img0.baidu.com/it/u=1249020888,2038992027&fm=253&fmt=auto&app=138&f=JPEG?w=380&h=380",
+                    "im_user_id": "agent-11111111126",
+                    "service_score": "3.50",
+                    "tags": [
+                        "学平险",
+                        "专业",
+                        "ENTJ"
+                    ]
+                }
+            },
+            {
+                "insure_type": "医疗险",
+                "recommendAgent": {
+                    "name": "钱耶",
+                    "bus_card_url": "https://img1.baidu.com/it/u=203898371,3673388904&fm=253&fmt=auto&app=138&f=JPEG?w=400&h=400",
+                    "im_user_id": "agent-11111111127",
+                    "service_score": "3.40",
+                    "tags": [
+                        "年金险",
+                        "可靠",
+                        "INFJ"
+                    ]
+                }
+            },
+            {
+                "insure_type": "意外险",
+                "recommendAgent": {
+                    "name": "冯湿",
+                    "bus_card_url": "https://img1.baidu.com/it/u=203898371,3673388904&fm=253&fmt=auto&app=138&f=JPEG?w=400&h=400",
+                    "im_user_id": "agent-11111111123",
+                    "service_score": "4.10",
+                    "tags": [
+                        "能动性高",
+                        "水瓶座",
+                        "INTJ"
+                    ]
+                }
+            }
+        ]
+    }
+}

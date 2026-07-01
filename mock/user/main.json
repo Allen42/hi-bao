@@ -1,0 +1,193 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "userInfo": {
+            "u_id": 2,
+            "phone": "15916459468",
+            "name": "郭洽彬",
+            "id_card": "445121199907244519",
+            "nickname": "Hibao88er7n",
+            "assure_rate": {
+                "重疾险": 0,
+                "医疗险": 2,
+                "身故险": 0,
+                "意外险": 0,
+                "年金险": 0
+            },
+            "province": "广东省",
+            "city": "深圳市",
+            "area": "南山区",
+            "latitude": "22.538443",
+            "longitude": "113.963782",
+            "assure_score": 2,
+            "check_assure_score_uv": 0
+        },
+        "cityAgentNum": 6,
+        "recommendAgent": [
+            {
+                "a_id": 6,
+                "im_user_id": "agent-13510787028",
+                "phone": "13510787028",
+                "name": "彭文涛",
+                "gender": null,
+                "user_type": 3,
+                "deadline": "2025-08-14T07:53:47.000Z",
+                "company": "柚子街科技有限公司",
+                "entry_time": "2024-10-10T16:00:00.000Z",
+                "service_score": "3.25",
+                "remark_num": 1,
+                "service_uv": null,
+                "work_year": 3,
+                "bus_card_url": "",
+                "bus_license_url": "",
+                "bus_license_code": "",
+                "rank": null,
+                "tags": [
+                    "热情",
+                    "射手座",
+                    "ENTP"
+                ],
+                "avatar": null,
+                "province": "广东省",
+                "city": "深圳市",
+                "area": "南山区",
+                "get_uv": 0,
+                "latitude": "22.532680",
+                "longitude": "113.944911",
+                "altitude": 10
+            },
+            {
+                "a_id": 9,
+                "im_user_id": "agent-18603070413",
+                "phone": "18603070413",
+                "name": "张原野",
+                "gender": 1,
+                "user_type": 0,
+                "deadline": null,
+                "company": null,
+                "entry_time": null,
+                "service_score": "2.00",
+                "remark_num": 0,
+                "service_uv": null,
+                "work_year": null,
+                "bus_card_url": null,
+                "bus_license_url": null,
+                "bus_license_code": null,
+                "rank": null,
+                "tags": null,
+                "avatar": null,
+                "province": "广东省",
+                "city": "深圳市",
+                "area": "南山区",
+                "get_uv": 0,
+                "latitude": "22.533544",
+                "longitude": "113.944083",
+                "altitude": null
+            },
+            {
+                "a_id": 4,
+                "im_user_id": "agent-13022055945",
+                "phone": "13022055945",
+                "name": "郭予鹏",
+                "gender": null,
+                "user_type": 1,
+                "deadline": null,
+                "company": "中国平安保险",
+                "entry_time": "2024-10-12T16:00:00.000Z",
+                "service_score": "1.80",
+                "remark_num": 0,
+                "service_uv": null,
+                "work_year": null,
+                "bus_card_url": "https://cos.yzjtech.com/hi/3cb7e5abb57d4ef0b3c0d43c7e0b0a31.png",
+                "bus_license_url": "https://cos.yzjtech.com/hi/6d93b15183bb4e2c957e8d141560bd65.png",
+                "bus_license_code": null,
+                "rank": null,
+                "tags": null,
+                "avatar": null,
+                "province": "广东省",
+                "city": "深圳市",
+                "area": "南山区",
+                "get_uv": 0,
+                "latitude": "22.533320",
+                "longitude": "113.930410",
+                "altitude": 10
+            }
+        ],
+        "recommendInsure": [
+            {
+                "mate_degree": 1,
+                "insure_type": "1V1明星咨询服务",
+                "product": {
+                    "city": "深圳市",
+                    "a_id": 4,
+                    "user_type": 1,
+                    "p_id": 18,
+                    "product_name": "1V1明星咨询服务",
+                    "type": 1,
+                    "product_img_url": [
+                        "https://pic2.zhimg.com/v2-37323725d6d625d040522df2324dd781_r.jpg"
+                    ],
+                    "price": 20000
+                }
+            },
+            {
+                "mate_degree": 1,
+                "insure_type": "意外险",
+                "product": {
+                    "city": "深圳市",
+                    "a_id": 5,
+                    "user_type": 1,
+                    "p_id": 10,
+                    "product_name": "长相伴（传世版）终身寿险",
+                    "type": 12,
+                    "product_img_url": [
+                        "https://img2.baidu.com/it/u=2718134504,858860786&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=720"
+                    ],
+                    "price": 30000
+                }
+            },
+            {
+                "mate_degree": 1,
+                "insure_type": "重疾险",
+                "product": {
+                    "city": "深圳市",
+                    "a_id": 4,
+                    "user_type": 1,
+                    "p_id": 4,
+                    "product_name": "长相伴（传世版）终身寿险",
+                    "type": 13,
+                    "product_img_url": [
+                        "https://img2.baidu.com/it/u=2718134504,858860786&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=720"
+                    ],
+                    "price": 30000
+                }
+            }
+        ],
+        "dayWelfare": {
+            "mate_degree": 1,
+            "insure_type": "意外险",
+            "product": {
+                "city": "深圳市",
+                "a_id": 6,
+                "p_id": 13,
+                "product_name": "长相伴（传世版）终身寿险",
+                "type": 12,
+                "product_img_url": [
+                    "https://img2.baidu.com/it/u=2718134504,858860786&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=720"
+                ],
+                "agent": {
+                    "name": "彭文涛",
+                    "bus_card_url": "",
+                    "im_user_id": "agent-13510787028",
+                    "service_score": "3.25",
+                    "tags": [
+                        "热情",
+                        "射手座",
+                        "ENTP"
+                    ]
+                }
+            }
+        }
+    }
+}

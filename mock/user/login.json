@@ -1,0 +1,30 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "u_id": 3,
+        "im_user_id": "user-13022055945",
+        "phone": "13022055945",
+        "name": null,
+        "gender": 1,
+        "nickname": "Hibao7x1111111h8",
+        "avatar": "https://cos.yzjtech.com/hi/0c8ef0265a144dbb83914c371b27ab10.jpeg",
+        "assure_rate": {
+            "重疾险": 0,
+            "医疗险": 2,
+            "身故险": 0,
+            "意外险": 0,
+            "年金险": 0
+        },
+        "province": "广东省",
+        "city": "深圳市",
+        "area": "南山区",
+        "address": null,
+        "latitude": "22.534020",
+        "longitude": "113.944240",
+        "altitude": null,
+        "assure_score": 2,
+        "usersig": "eJwtjcsOgjAURP*lWxRLLY*QuDKGBcbEYAxbTW-hijRYWsQY-11es5szk5kvuRwztwNNYsJcSlaTRwHKoMQJ2xb02ioBEhWIpdGK6tY0KEjsBZRS7rOIzYnBGgYaMr5lnHneTKFvUI-cD4OIjlp2sBguFP-kXbk-6I3NKi2fD5kah-enc2FqHryKJLm-c*tU6ZXuyO8P4Ag2Eg__",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1X2lkIjozLCJwaG9uZSI6IjEzMDIyMDU1OTQ1IiwibmFtZSI6bnVsbCwidXNlcnNpZyI6ImVKd3RqY3NPZ2pBVVJQKmxXeFJMTFkqUXVES0dCY2JFWUF4YlRXLWhpalJZV3NRWS0xMWVzNXN6azVrdnVSd3p0d05OWXNKY1NsYVRSd0hLb01RSjJ4YjAyaW9CRWhXSXBkR0s2dFkwS0Vqc0JaUlM3ck9JelluQkdnWWFNcjVsbkhuZVRLRnZVSS1jRDRPSWpscDJzQmd1RlAta1hiay02STNOS2kyZkQ1a2FoLWVuYzJGcUhyeUtKTG0tYyp0VTZaWHV5TzhQNEFnMkVnX18iLCJsb2dpbl90aW1lIjoxNzI0MzI0MjExNjc0LCJpYXQiOjE3MjQzMjQyMTF9.kgCjEuDj0UVdt62eTlKnhZQptLG-LOfBLvbXtTXa_aA"
+    }
+}

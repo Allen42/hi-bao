@@ -1,0 +1,12 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "nation": "中国",
+        "province": "广东省",
+        "city": "深圳市",
+        "district": "南山区",
+        "street": "沙河东路",
+        "street_number": ""
+    }
+}

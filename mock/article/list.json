@@ -1,0 +1,22 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": {
+        "list": [
+            {
+                "article_id": 1,
+                "title": "受贿4.32亿余元 贵州省政协原副主席李再勇一审被判死缓",
+                "summary": "据人民日报消息，2024年8月13日，重庆市第五中级人民法院公开宣判贵州省政协原党组成员、副主席李再勇受贿、滥用职权一...",
+                "pic_url": "https://t7.baidu.com/it/u=2616352375,2990539731&fm=3035&app=3035&f=JPEG&size=f990,558",
+                "article_url": "https://cos.yzjtech.com/hi/article/test.html",
+                "is_recommend": 1,
+                "publish_time": "2024-08-13T09:18:29.000Z"
+            }
+        ],
+        "pagination": {
+            "total": "1",
+            "current": 1,
+            "pageSize": 20
+        }
+    }
+}

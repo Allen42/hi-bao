@@ -1,0 +1,42 @@
+{
+    "statusCode": 0,
+    "error": "",
+    "data": [
+        {
+            "id": 1,
+            "type": 11,
+            "product_name": "长相伴（传世版）终身寿险",
+            "product_img_url": [
+                "@image(300x300)"
+            ],
+            "price": 30000,
+            "visit_uv": 2,
+            "insert_time": "2024-07-04T03:18:40.000Z",
+            "productIntroduction": "有效保额每年3%递增"
+        },
+        {
+            "id": 23,
+            "type": 11,
+            "product_name": "幸福医疗险",
+            "product_img_url": [
+                "@image(300x300)"
+            ],
+            "price": 20000,
+            "visit_uv": 0,
+            "insert_time": "2024-07-10T10:09:50.000Z",
+            "productIntroduction": "有效保额每年3%递增"
+        },
+        {
+            "id": 17,
+            "type": 1,
+            "product_name": "1V1明星咨询服务",
+            "product_img_url": [
+                "@image(300x300)"
+            ],
+            "price": 20000,
+            "visit_uv": 0,
+            "insert_time": "2024-07-04T03:27:45.000Z",
+            "productIntroduction": "有效保额每年3%递增"
+        }
+    ]
+}
